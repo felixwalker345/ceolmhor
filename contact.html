@@ -5,17 +5,17 @@
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Enquiries — Ceòlmhor</title>
-  <meta name="description" content="Enquire about piping tuition, a trial lesson, or an events booking. Based in Edinburgh, teaching online worldwide.">
+  <meta name="description" content="Enquire about a performance, a commissioned composition, or a venue booking. Based in Edinburgh, performing across Scotland and worldwide.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ceòlmhor">
   <meta property="og:title" content="Enquiries — Ceòlmhor">
-  <meta property="og:description" content="Enquire about piping tuition, a trial lesson, or an events booking. Based in Edinburgh, teaching online worldwide.">
+  <meta property="og:description" content="Enquire about a performance, a commissioned composition, or a venue booking. Based in Edinburgh, performing across Scotland and worldwide.">
   <meta property="og:image" content="https://www.ceolmhor.scot/images/Ceolmhor_logo_transparent.png">
-  <meta property="og:image:alt" content="Ceòlmhor — Scottish piping tuition and performance, Edinburgh">
+  <meta property="og:image:alt" content="Ceòlmhor — bespoke Scottish piping and composition, Edinburgh">
   <meta property="og:url" content="https://www.ceolmhor.scot/contact.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Enquiries — Ceòlmhor">
-  <meta name="twitter:description" content="Enquire about piping tuition, a trial lesson, or an events booking. Based in Edinburgh, teaching online worldwide.">
+  <meta name="twitter:description" content="Enquire about a performance, a commissioned composition, or a venue booking. Based in Edinburgh, performing across Scotland and worldwide.">
   <meta name="twitter:image" content="https://www.ceolmhor.scot/images/Ceolmhor_logo_transparent.png">
   <link rel="canonical" href="https://www.ceolmhor.scot/contact.html">
   <meta name="theme-color" content="#0d0d0d">
@@ -33,7 +33,7 @@
   "@context": "https://schema.org",
   "@type": "ContactPage",
   "name": "Enquiries — Ceòlmhor",
-  "description": "Enquire about bagpipe tuition, a trial lesson, or a performance booking.",
+  "description": "Enquire about a performance, a commissioned composition, or a venue booking.",
   "url": "https://www.ceolmhor.scot/contact.html",
   "provider": { "@id": "https://www.ceolmhor.scot/#business" }
 }
@@ -53,7 +53,6 @@
       </div>
       <div class="nav__links">
         <a href="about.html" data-gd="Mu Dhèidhinn">About</a>
-        <a href="tuition.html" data-gd="Oideachd">Tuition</a>
         <a href="performance.html" data-gd="Taisbeantas">Performance</a>
         <a href="compositions.html" data-gd="Sgrìobhaidhean">Compositions</a>
         <a href="gallery.html" data-gd="Gailearaidh">Gallery</a>
@@ -72,7 +71,6 @@
   <div class="nav__overlay" role="dialog" aria-label="Navigation menu">
     <a href="index.html" data-gd="Dachaigh">Home</a>
     <a href="about.html" data-gd="Mu Dhèidhinn">About</a>
-    <a href="tuition.html" data-gd="Oideachd">Tuition</a>
     <a href="performance.html" data-gd="Taisbeantas">Performance</a>
     <a href="compositions.html" data-gd="Sgrìobhaidhean">Compositions</a>
     <a href="gallery.html" data-gd="Gailearaidh">Gallery</a>
@@ -132,11 +130,7 @@
             <div class="wizard-step" id="step-1">
               <h2 class="wizard-step__heading" data-gd="Dè tha thu ag iarraidh?">What are you looking for?</h2>
               <div class="wizard-category-grid">
-                <button type="button" class="wizard-category-btn" data-primary="tuition" aria-pressed="false">
-                  <span class="wizard-category-btn__title" data-gd="Oideachd">Tuition</span>
-                  <span class="wizard-category-btn__desc" data-gd="Leasanan airson a h-uile ìre — leasan deuchainn no oideachd cunbhalach">Lessons for all levels — trial lesson or regular tuition</span>
-                </button>
-                <button type="button" class="wizard-category-btn" data-primary="performance" aria-pressed="false">
+                <button type="button" class="wizard-category-btn wizard-category-btn--wide" data-primary="performance" aria-pressed="false">
                   <span class="wizard-category-btn__title" data-gd="Taisbeantas">Performance</span>
                   <span class="wizard-category-btn__desc" data-gd="Bainnsean, tiodhlacaidhean, Oidhche Burns, dìnnearaichean corporra, agus tuilleadh">Weddings, funerals, Burns Nights, corporate dinners, and more</span>
                 </button>
@@ -156,21 +150,6 @@
 
             <!-- ── Step 2: Sub-type ────────────────────────────── -->
             <div class="wizard-step hidden" id="step-2" aria-hidden="true">
-
-              <!-- Tuition -->
-              <div id="step2-tuition" class="wizard-step-panel hidden">
-                <h2 class="wizard-step__heading" data-gd="Dè seòrsa oideachd?">What kind of tuition?</h2>
-                <div class="wizard-option-grid">
-                  <button type="button" class="wizard-option-btn" data-sub="trial" aria-pressed="false">
-                    <span class="wizard-option-btn__title" data-gd="Leasan Deuchainn">Trial Lesson</span>
-                    <span class="wizard-option-btn__desc" data-gd="An-asgaidh, gun chumhnantas">Free, no commitment</span>
-                  </button>
-                  <button type="button" class="wizard-option-btn" data-sub="regular" aria-pressed="false">
-                    <span class="wizard-option-btn__title" data-gd="Oideachd Àbhaisteach">Regular Tuition</span>
-                    <span class="wizard-option-btn__desc" data-gd="Leasain a' leantainn, tagh an ìre agad">Ongoing lessons — choose your tier</span>
-                  </button>
-                </div>
-              </div>
 
               <!-- Performance -->
               <div id="step2-performance" class="wizard-step-panel hidden">
@@ -416,33 +395,6 @@
                 </div>
               </div>
 
-              <!-- Tuition tiers -->
-              <div id="step3-tuition" class="wizard-step-panel hidden">
-                <h2 class="wizard-step__heading" data-gd="Dè an ìre?">Which tier?</h2>
-                <div class="wizard-tier-grid wizard-tier-grid--tuition">
-                  <button type="button" class="wizard-tier-btn" data-tier="beginner" aria-pressed="false">
-                    <span class="wizard-tier-btn__pkg">Tier I</span>
-                    <span class="wizard-tier-btn__title" data-gd="Bunasach">Foundational</span>
-                    <span class="wizard-tier-btn__desc" data-gd="Ionnsraicheadh-cleachdaidh: beul-chruth, suidheachadh làimh, sgèile, ceòl tòiseachaidh">Practice chanter: embouchure, hand position, scales, first tunes</span>
-                  </button>
-                  <button type="button" class="wizard-tier-btn" data-tier="intermediate" aria-pressed="false">
-                    <span class="wizard-tier-btn__pkg">Tier II</span>
-                    <span class="wizard-tier-btn__title" data-gd="Leasachadh">Developing</span>
-                    <span class="wizard-tier-btn__desc" data-gd="Grasnòtan, dùblachadh, togail clàr-puing, tòiseachadh farpaiseachd">Gracenotes, doublings, repertoire building, competition introduction</span>
-                  </button>
-                  <button type="button" class="wizard-tier-btn" data-tier="advanced" aria-pressed="false">
-                    <span class="wizard-tier-btn__pkg">Tier III</span>
-                    <span class="wizard-tier-btn__title" data-gd="Fileanta">Proficient</span>
-                    <span class="wizard-tier-btn__desc" data-gd="Pìob-mhòr slàn: teicneag shèididh, clàr-puing bann, MSR">Full bagpipes: blowing technique, band repertoire, MSR</span>
-                  </button>
-                  <button type="button" class="wizard-tier-btn" data-tier="piobaireachd" aria-pressed="false">
-                    <span class="wizard-tier-btn__pkg">Tier IV</span>
-                    <span class="wizard-tier-btn__title" data-gd="Adhartach">Advanced</span>
-                    <span class="wizard-tier-btn__desc" data-gd="MSR àrd-ìre, tòiseachadh Ceòl Mòr, deiseil airson farpaiseachd">Advanced MSR, Ceòl Mòr introduction, competition-ready</span>
-                  </button>
-                </div>
-              </div>
-
               <!-- Composition: format + piece type -->
               <div id="step3-composition" class="wizard-step-panel hidden">
                 <h2 class="wizard-step__heading" data-gd="Airson cò an ionnstramaid?">For which instrument?</h2>
@@ -492,26 +444,6 @@
                   </fieldset>
                 </div>
               </div>
-
-              <!-- Tuition: delivery + child -->
-              <div id="step4-tuition" class="wizard-step-panel hidden">
-                <h2 class="wizard-step__heading" data-gd="Ciamar a b' fheàrr leat ionnsachadh?">How would you like to learn?</h2>
-                <div class="wizard-option-grid">
-                  <button type="button" class="wizard-option-btn" data-delivery="in-person" aria-pressed="false">
-                    <span class="wizard-option-btn__title" data-gd="An Làthair">In-Person</span>
-                    <span class="wizard-option-btn__desc" data-gd="Dùn Èideann">Edinburgh</span>
-                  </button>
-                  <button type="button" class="wizard-option-btn" data-delivery="online" aria-pressed="false">
-                    <span class="wizard-option-btn__title" data-gd="Air-loidhne">Online</span>
-                    <span class="wizard-option-btn__desc" data-gd="Air feadh an t-saoghail">Worldwide</span>
-                  </button>
-                </div>
-                <label class="child-enquiry-checkbox" style="margin-top:1.5rem;">
-                  <input type="checkbox" id="child-enquiry-check" name="child-enquiry" value="yes">
-                  <span data-gd="Tha mi a' cur a-steach air son leanabh">I am applying on behalf of a child</span>
-                </label>
-              </div>
-
             </div>
 
             <!-- ── Step 5: Your details ────────────────────────── -->
@@ -552,8 +484,8 @@
                   id="message"
                   name="message"
                   rows="4"
-                  placeholder="Please include any relevant details — location, time, level of experience, or specific requirements."
-                  data-gd-placeholder="Thoir a-steach mion-fhiosrachadh sam bith — àite, àm, ìre eòlais, no riatanasan sònraichte."
+                  placeholder="Please include any relevant details — venue, timings, guest numbers, or specific requirements."
+                  data-gd-placeholder="Thoir a-steach mion-fhiosrachadh sam bith — àite, amannan, àireamh aoighean, no riatanasan sònraichte."
                 ></textarea>
               </div>
               <div class="form-submit">
@@ -572,8 +504,6 @@
             <!-- Hidden fields for submission -->
             <input type="hidden" name="enquiry-primary"    id="enquiry-primary-hidden">
             <input type="hidden" name="enquiry-type"       id="enquiry-type-hidden">
-            <input type="hidden" name="enquiry-tier"       id="enquiry-tier-hidden">
-            <input type="hidden" name="enquiry-delivery"   id="enquiry-delivery-hidden">
             <input type="hidden" name="enquiry-comp-type"  id="enquiry-comp-type-hidden">
             <input type="hidden" name="enquiry-comp-format" id="enquiry-comp-format-hidden">
             <input type="hidden" name="enquiry-comp-piece" id="enquiry-comp-piece-hidden">
@@ -609,7 +539,7 @@
         <img src="images/Ceolmhor_logo_transparent.png" alt="" class="footer__brand-img" aria-hidden="true">
         <div class="footer__brand-text">
           <span class="footer__logo">Ceòlmhor</span>
-          <p class="footer__tagline" data-gd="Sàr-mhathais na h-Alba · Oideachd is Taisbeantas Pìobaireachd">Scottish Excellence · Piping Tuition and Performance</p>
+          <p class="footer__tagline" data-gd="Sàr-mhathais na h-Alba · Pìobaireachd is Sgrìobhadh Sònraichte">Scottish Excellence · Bespoke Piping and Composition</p>
         </div>
       </div>
 
@@ -618,7 +548,6 @@
         <ul>
           <li><a href="index.html" data-gd="Dachaigh">Home</a></li>
           <li><a href="about.html" data-gd="Mu Dhèidhinn">About</a></li>
-          <li><a href="tuition.html" data-gd="Oideachd">Tuition</a></li>
           <li><a href="performance.html" data-gd="Taisbeantas">Performance</a></li>
           <li><a href="compositions.html" data-gd="Sgrìobhaidhean">Compositions</a></li>
           <li><a href="gallery.html" data-gd="Gailearaidh">Gallery</a></li>
@@ -653,8 +582,6 @@
       primary:     '',
       sub:         '',
       perfTier:    '',
-      tuitionTier: '',
-      delivery:    '',
       compType:    '',
       compFormat:  '',
       compPiece:   '',
@@ -671,8 +598,6 @@
     /* ── Hidden fields ────────────────────────────────────────────── */
     var primaryHidden    = document.getElementById('enquiry-primary-hidden');
     var typeHidden       = document.getElementById('enquiry-type-hidden');
-    var tierHidden       = document.getElementById('enquiry-tier-hidden');
-    var deliveryHidden   = document.getElementById('enquiry-delivery-hidden');
     var compTypeHidden   = document.getElementById('enquiry-comp-type-hidden');
     var compFormatHidden = document.getElementById('enquiry-comp-format-hidden');
     var compPieceHidden  = document.getElementById('enquiry-comp-piece-hidden');
@@ -690,13 +615,12 @@
 
     function needsStep3() {
       if (state.primary === 'performance') return TIERED_PERF_SUBS.indexOf(state.sub) !== -1;
-      if (state.primary === 'tuition')     return state.sub === 'regular';
       if (state.primary === 'composition') return state.compType !== 'score';
       return false;
     }
 
     function needsStep4() {
-      return state.primary === 'performance' || state.primary === 'venue' || state.primary === 'tuition';
+      return state.primary === 'performance' || state.primary === 'venue';
     }
 
     function getNextStep() {
@@ -721,13 +645,11 @@
       if (currentStep === 1) return !!state.primary;
       if (currentStep === 2) {
         if (state.primary === 'composition') return !!state.compType;
-        if (state.primary === 'tuition')     return !!state.sub;
         if (state.primary === 'performance') return !!state.sub;
         return true; /* venue, other */
       }
       if (currentStep === 3) {
         if (state.primary === 'performance')  return !!state.perfTier;
-        if (state.primary === 'tuition')      return !!state.tuitionTier;
         if (state.primary === 'composition')  return !!state.compFormat;
         return true;
       }
@@ -837,15 +759,13 @@
       }
       if (n === 3) {
         document.querySelectorAll('#step-3 .wizard-step-panel').forEach(function (p) { p.classList.add('hidden'); });
-        var id = state.primary === 'composition' ? 'step3-composition'
-               : state.primary === 'tuition'     ? 'step3-tuition'
-               : 'step3-' + state.sub;
+        var id = state.primary === 'composition' ? 'step3-composition' : 'step3-' + state.sub;
         var panel = document.getElementById(id);
         if (panel) panel.classList.remove('hidden');
       }
       if (n === 4) {
         document.querySelectorAll('#step-4 .wizard-step-panel').forEach(function (p) { p.classList.add('hidden'); });
-        var panel = document.getElementById(state.primary === 'tuition' ? 'step4-tuition' : 'step4-date');
+        var panel = document.getElementById('step4-date');
         if (panel) panel.classList.remove('hidden');
       }
       if (n === 6) renderSummary();
@@ -858,8 +778,6 @@
       if (p === 'venue')       return [1,2,4,5,6];
       if (p === 'composition' && state.compType === 'score') return [1,2,5,6];
       if (p === 'composition') return [1,2,3,5,6];
-      if (p === 'tuition' && s === 'trial') return [1,2,4,5,6];
-      if (p === 'tuition')     return [1,2,3,4,5,6];
       if (p === 'performance' && TIERED_PERF_SUBS.indexOf(s) !== -1) return [1,2,3,4,5,6];
       if (p === 'performance') return [1,2,4,5,6];
       return [1,2,3,4,5,6];
@@ -888,10 +806,8 @@
       var el = document.getElementById('wizard-summary');
       if (!el) return;
 
-      var primaryLabels = { tuition: 'Tuition', performance: 'Performance', composition: 'Composition', venue: 'Venue or Events Team', other: 'Other' };
-      var subLabels     = { wedding: 'Wedding & Civil Ceremony', funeral: 'Funeral & Memorial', burns: 'Burns Night', corporate: 'Corporate & Business Dinner', festival: 'Ceilidh & Dance Events', hogmanay: 'Hogmanay & the Scottish Calendar', graduation: 'Graduation & Civic Ceremony', custom: 'Custom Engagement', trial: 'Trial Lesson', regular: 'Regular Tuition', private: 'Private Commission', media: 'Media & Commercial', institutional: 'Heritage & Institutional', score: 'Catalogue Score' };
-      var tuitionLabels = { beginner: 'Tier I — Foundational', intermediate: 'Tier II — Developing', advanced: 'Tier III — Proficient', piobaireachd: 'Tier IV — Advanced' };
-      var deliveryLabels = { 'in-person': 'In-Person (Edinburgh)', online: 'Online' };
+      var primaryLabels = { performance: 'Performance', composition: 'Composition', venue: 'Venue or Events Team', other: 'Other' };
+      var subLabels     = { wedding: 'Wedding & Civil Ceremony', funeral: 'Funeral & Memorial', burns: 'Burns Night', corporate: 'Corporate & Business Dinner', festival: 'Ceilidh & Dance Events', hogmanay: 'Hogmanay & the Scottish Calendar', graduation: 'Graduation & Civic Ceremony', custom: 'Custom Engagement', private: 'Private Commission', media: 'Media & Commercial', institutional: 'Heritage & Institutional', score: 'Catalogue Score' };
       var formatLabels  = { solo: 'Solo Pipe', band: 'Pipe Band' };
       var pieceLabels   = { march: 'March', 'slow-air': 'Slow Air', reel: 'Reel', jig: 'Jig', strathspey: 'Strathspey', hornpipe: 'Hornpipe', piobaireachd: 'Pìobaireachd', contemporary: 'Contemporary', open: 'Open — not sure yet' };
 
@@ -914,8 +830,6 @@
       if (perfTierLabel)     items.push({ l: 'Package', v: perfTierLabel });
       if (state.addSet)           items.push({ l: 'Additional set',     v: '+£75 (approximately 20–25 minutes)' });
       if (state.eventCommission)  items.push({ l: 'Event Commission',   v: 'Bespoke Event Commission (+from £200)' });
-      if (state.tuitionTier) items.push({ l: 'Tier', v: tuitionLabels[state.tuitionTier] || state.tuitionTier });
-      if (state.delivery)    items.push({ l: 'Lessons', v: deliveryLabels[state.delivery] || state.delivery });
       if (state.compType)    items.push({ l: state.compType === 'score' ? 'Enquiry' : 'Commission', v: subLabels[state.compType] || state.compType });
       if (state.compType === 'score' && state.compTitle) items.push({ l: 'Composition', v: state.compTitle });
       if (state.compFormat)  items.push({ l: 'Format', v: formatLabels[state.compFormat] || state.compFormat });
@@ -935,8 +849,7 @@
       var pType    = params.get('type');
       var pSub     = params.get('sub');
       var pTier    = params.get('tier');
-      var pDelivery = params.get('delivery');
-      if (!pType) return;
+      if (['performance', 'composition', 'venue', 'other'].indexOf(pType) === -1) return;
 
       /* Set primary */
       state.primary = pType;
@@ -950,7 +863,7 @@
       }
 
       /* Set sub */
-      if (pType === 'performance' || pType === 'tuition') {
+      if (pType === 'performance') {
         if (pSub) {
           state.sub = pSub;
           typeHidden.value = pSub;
@@ -978,11 +891,6 @@
             perfTierHidden.value = pTier;
             var tierBtn = document.querySelector('#step3-' + pSub + ' [data-perf-tier="' + pTier + '"]');
             if (tierBtn) { tierBtn.classList.add('selected'); tierBtn.setAttribute('aria-pressed', 'true'); }
-          } else if (pType === 'tuition') {
-            state.tuitionTier = pTier;
-            tierHidden.value = pTier;
-            var tuitionBtn = document.querySelector('#step3-tuition [data-tier="' + pTier + '"]');
-            if (tuitionBtn) { tuitionBtn.classList.add('selected'); tuitionBtn.setAttribute('aria-pressed', 'true'); }
           }
           if (needsStep4()) {
             setupStep(4);
@@ -1006,13 +914,6 @@
         stepHistory = [1, 2]; showStep(5);
       }
 
-      if (pDelivery) {
-        state.delivery = pDelivery;
-        deliveryHidden.value = pDelivery;
-        var delivBtn = document.querySelector('#step4-tuition [data-delivery="' + pDelivery + '"]');
-        if (delivBtn) { delivBtn.classList.add('selected'); delivBtn.setAttribute('aria-pressed', 'true'); }
-      }
-
       updateNav(currentStep);
     }
 
@@ -1028,21 +929,11 @@
         state.primary = btn.dataset.primary;
         primaryHidden.value = state.primary;
         /* Reset downstream */
-        state.sub = ''; state.perfTier = ''; state.tuitionTier = '';
-        state.delivery = ''; state.compType = ''; state.compFormat = ''; state.compPiece = ''; state.compTitle = ''; state.addSet = false; state.eventCommission = false;
-        typeHidden.value = ''; tierHidden.value = ''; deliveryHidden.value = '';
+        state.sub = ''; state.perfTier = '';
+        state.compType = ''; state.compFormat = ''; state.compPiece = ''; state.compTitle = ''; state.addSet = false; state.eventCommission = false;
+        typeHidden.value = '';
         compTypeHidden.value = ''; compFormatHidden.value = ''; compPieceHidden.value = ''; compTitleHidden.value = '';
         perfTierHidden.value = ''; addSetHidden.value = ''; eventCommissionHidden.value = '';
-        updateContinueState();
-      });
-    });
-
-    /* Step 2: Tuition sub-type */
-    document.querySelectorAll('#step2-tuition [data-sub]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        document.querySelectorAll('#step2-tuition [data-sub]').forEach(function (b) { b.classList.remove('selected'); b.setAttribute('aria-pressed', 'false'); });
-        btn.classList.add('selected'); btn.setAttribute('aria-pressed', 'true');
-        state.sub = btn.dataset.sub; typeHidden.value = state.sub;
         updateContinueState();
       });
     });
@@ -1108,19 +999,6 @@
       }
     });
 
-    /* Step 3: Tuition tier */
-    var step3Tuition = document.getElementById('step3-tuition');
-    if (step3Tuition) {
-      step3Tuition.querySelectorAll('[data-tier]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          step3Tuition.querySelectorAll('[data-tier]').forEach(function (b) { b.classList.remove('selected'); b.setAttribute('aria-pressed', 'false'); });
-          btn.classList.add('selected'); btn.setAttribute('aria-pressed', 'true');
-          state.tuitionTier = btn.dataset.tier; tierHidden.value = state.tuitionTier;
-          updateContinueState();
-        });
-      });
-    }
-
     /* Step 3: Composition format */
     var step3Comp = document.getElementById('step3-composition');
     if (step3Comp) {
@@ -1139,18 +1017,6 @@
           step3Comp.querySelectorAll('[data-comp-piece]').forEach(function (b) { b.classList.remove('selected'); b.setAttribute('aria-pressed', 'false'); });
           btn.classList.add('selected'); btn.setAttribute('aria-pressed', 'true');
           state.compPiece = btn.dataset.compPiece; compPieceHidden.value = state.compPiece;
-        });
-      });
-    }
-
-    /* Step 4: Delivery */
-    var step4Tuition = document.getElementById('step4-tuition');
-    if (step4Tuition) {
-      step4Tuition.querySelectorAll('[data-delivery]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          step4Tuition.querySelectorAll('[data-delivery]').forEach(function (b) { b.classList.remove('selected'); b.setAttribute('aria-pressed', 'false'); });
-          btn.classList.add('selected'); btn.setAttribute('aria-pressed', 'true');
-          state.delivery = btn.dataset.delivery; deliveryHidden.value = state.delivery;
         });
       });
     }
