@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.ceolmhor.scot/sitemap.xml
+Sitemap: https://ceolmhor.scot/sitemap.xml

@@ -1,13 +1,13 @@
 # Ceòlmhor — Full Content Mirror
 
 > Edinburgh-based ceremonial Highland piping and bespoke composition. Scottish Excellence · Bespoke Piping and Composition.
-> Contact: contact@ceolmhor.scot | Edinburgh, Scotland | https://www.ceolmhor.scot
+> Contact: contact@ceolmhor.scot | Edinburgh, Scotland | https://ceolmhor.scot
 
 ---
 
 ## Home
 
-**URL:** https://www.ceolmhor.scot/
+**URL:** https://ceolmhor.scot/
 
 Ceòlmhor ("kyowl-vor" · melodious) — Scottish Excellence · Bespoke Piping and Composition. Based in Edinburgh, Scotland. Performing worldwide.
 
@@ -38,7 +38,7 @@ Professional Scottish piping for hotels, private venues, universities, cultural 
 
 ## About
 
-**URL:** https://www.ceolmhor.scot/about.html
+**URL:** https://ceolmhor.scot/about.html
 
 The Highland bagpipe is one of the few instruments that carries a culture within it — a language, a history, and a ceremonial weight that is too often reduced to background colour. Ceòlmhor was founded on the conviction that the instrument deserves to be presented with that context intact. Every performance and every composition is rooted in the Gàidhlig tradition, and prepared with the care the occasion deserves.
 
@@ -72,7 +72,7 @@ Ceòlmhor works alongside venues, hotels, cultural spaces, and hospitality brand
 
 ## Performance
 
-**URL:** https://www.ceolmhor.scot/performance.html
+**URL:** https://ceolmhor.scot/performance.html
 
 Ceòlmhor performs at weddings, funerals, Burns Nights, corporate dinners, ceilidhs, and civic ceremonies across Edinburgh and Scotland — including the Royal Edinburgh Military Tattoo and the Armistice Day Service at the Scottish National War Memorial. Every engagement is handled professionally from first contact to final note.
 
@@ -111,7 +111,7 @@ Based in Edinburgh. Available across Scotland. Travel and, where needed, accommo
 
 ## Performance — Wedding & Civil Ceremony
 
-**URL:** https://www.ceolmhor.scot/performance/wedding.html
+**URL:** https://ceolmhor.scot/performance/wedding.html
 
 Professional piping for weddings and civil ceremonies in Edinburgh and across Scotland. Full Highland dress worn at all formal engagements. Repertoire discussed and agreed in advance. Book 6–12 months ahead for peak summer weekends.
 
@@ -119,7 +119,7 @@ Professional piping for weddings and civil ceremonies in Edinburgh and across Sc
 
 ## Performance — Funeral & Memorial
 
-**URL:** https://www.ceolmhor.scot/performance/funeral.html
+**URL:** https://ceolmhor.scot/performance/funeral.html
 
 From £295. Ceòlmhor treats all funeral enquiries as a priority and operates a priority response policy for short-notice bookings. Note urgency in the contact form message field.
 
@@ -127,7 +127,7 @@ From £295. Ceòlmhor treats all funeral enquiries as a priority and operates a 
 
 ## Performance — Burns Night
 
-**URL:** https://www.ceolmhor.scot/performance/burns.html
+**URL:** https://ceolmhor.scot/performance/burns.html
 
 From £450. Burns Suppers, St Andrew's Night, and traditional Scottish gatherings. Book 2–3 months ahead for preferred dates.
 
@@ -135,7 +135,7 @@ From £450. Burns Suppers, St Andrew's Night, and traditional Scottish gathering
 
 ## Performance — Corporate & Business Dinner
 
-**URL:** https://www.ceolmhor.scot/performance/corporate.html
+**URL:** https://ceolmhor.scot/performance/corporate.html
 
 From £495. Guest arrivals, drinks receptions, formal welcomes, dinner entrances, corporate galas and annual dinners.
 
@@ -143,7 +143,7 @@ From £495. Guest arrivals, drinks receptions, formal welcomes, dinner entrances
 
 ## Performance — Ceilidh & Cultural Events
 
-**URL:** https://www.ceolmhor.scot/performance/ceilidh-cultural.html
+**URL:** https://ceolmhor.scot/performance/ceilidh-cultural.html
 
 From £450. Ceilidhs, cultural organisation events, heritage celebrations.
 
@@ -151,7 +151,7 @@ From £450. Ceilidhs, cultural organisation events, heritage celebrations.
 
 ## Performance — Hogmanay & the Scottish Calendar
 
-**URL:** https://www.ceolmhor.scot/performance/hogmanay.html
+**URL:** https://ceolmhor.scot/performance/hogmanay.html
 
 From £495. Hogmanay, New Year celebrations, and other Scottish calendar occasions.
 
@@ -159,7 +159,7 @@ From £495. Hogmanay, New Year celebrations, and other Scottish calendar occasio
 
 ## Compositions
 
-**URL:** https://www.ceolmhor.scot/compositions.html
+**URL:** https://ceolmhor.scot/compositions.html
 
 A growing catalogue of original works — marches, slow airs, and Pìobaireachd — available for performance and download. Scores delivered as typeset PDFs. Licensed for personal and private performance use only; commercial recording, broadcast, or competitive performance requires a separate licensing arrangement.
 
@@ -185,7 +185,7 @@ A growing catalogue of original works — marches, slow airs, and Pìobaireachd 
 
 ## FAQ
 
-**URL:** https://www.ceolmhor.scot/faq.html
+**URL:** https://ceolmhor.scot/faq.html
 
 ### General
 
@@ -240,7 +240,7 @@ Yes — event commissions can be premiered at the performance booking. Typeset s
 
 ## Contact
 
-**URL:** https://www.ceolmhor.scot/contact.html
+**URL:** https://ceolmhor.scot/contact.html
 
 Email: contact@ceolmhor.scot
 Location: Edinburgh, Scotland
@@ -251,6 +251,6 @@ Enquiry form available for: performance, venue/institutional bookings, and commi
 
 ## Privacy Notice
 
-**URL:** https://www.ceolmhor.scot/privacy.html
+**URL:** https://ceolmhor.scot/privacy.html
 
 Data handling and privacy policy for Ceòlmhor.

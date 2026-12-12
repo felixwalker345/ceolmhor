@@ -9,7 +9,7 @@
  *   TO_EMAIL        — notification recipient (contact@ceolmhor.scot)
  */
 
-const ALLOWED_ORIGIN = 'https://www.ceolmhor.scot';
+const ALLOWED_ORIGIN = 'https://ceolmhor.scot';
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': ALLOWED_ORIGIN,
